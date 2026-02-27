@@ -1,0 +1,176 @@
+/* ================================
+   Mr_media.css - Responsive Settings
+   (Dark Mode / Colors Updated)
+   ================================ */
+
+@media screen and (max-width: 1025px) {
+  /* 1. Hero section */
+  .hero {
+    min-height: auto;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  /* 2. Header buttons */
+  .hero-header {
+    padding: 1rem;
+    flex-direction: row; 
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #000000; /* Black */
+  }
+  .logo-box img {
+    height: 40px; 
+  }
+
+  .btn-container {
+    display: flex;
+    flex-direction: row; 
+    justify-content: flex-end; 
+    gap: 0.8rem;
+  }
+  .book-btn,
+  .contact-btn {
+    flex: 1;
+    min-width: 70px;   /* <--- Updated: Kam kiya taaki button compact ho */
+    width: auto;
+    font-size: 0.65rem; /* <--- Updated: Text size chota kiya */
+    padding: 0.4rem;    /* <--- Updated: Padding kam ki (Height kam hogi) */
+    border-radius: 15px; /* <--- Added: Thoda radius kam kiya taaki shape sahi dikhe */
+  }
+  /* 3. Grid */
+  .wave-content-area {
+    display: flex;
+    flex-direction: column;
+    padding: 4rem 1rem 1rem;
+    gap: 2.5rem;
+  }
+  
+  /* center each item */
+  .wave-content-area > * {
+    justify-self: center !important;
+    margin: 0 auto !important;
+    width: 100%;
+    max-width: 340px;
+  }
+
+  /* 4. Speaker circle */
+  .speaker__circle {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto;
+  }
+  .circle-anim {
+    width: 226px; 
+    height: 226px;
+    top: -3px; left: -3px;
+  }
+  .speaker__name {
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    margin: 0.75rem auto 0;
+    max-width: 260px;
+    text-align: center;
+  }
+
+  /* 5. Boxes */
+  .box {
+    max-width: none;
+    padding: 0;
+  }
+  
+  .box-header h2 {
+    font-size: 1.1rem;
+    line-height: 1.2;
+    margin-bottom: 0.25rem;
+  }
+
+  .box-content {
+    padding: 1.5rem 1rem;
+  }
+  .box-content p,
+  .box-content ul li {
+    font-size: 0.9rem;
+  }
+
+  /* 6. Video section */
+  .video-section video {
+    max-height: 200px;
+  }
+  .play-overlay {
+    width: 45px;
+    height: 45px;
+  }
+  .play-overlay i {
+    font-size: 1.2rem;
+  }
+
+  /* 7. Carousel */
+  .carousel img {
+    width: 220px;
+    margin-right: 0.5rem;
+  }
+  @keyframes scroll-left {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-1824px); }
+  }
+
+  .carousel {
+    animation: scroll-left 20s linear infinite;
+  }
+
+  /* 8. Footer */
+  .hero-footer .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .footer-item {
+    text-align: left;
+    flex: none;
+    width: 100%;
+    max-width: 300px;
+  }
+  .hero-footer {
+    position: static !important;
+    bottom: auto !important;
+    left: auto !important;
+    width: 100%;
+    margin-top: 1.5rem;
+    border-radius: 20px 20px 0 0;
+    z-index: 1;
+  }
+
+  .map-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  /* 9. Modal */
+  .modal {
+    width: 95%;
+    max-width: none;
+    padding: 1rem;
+  }
+  .modal h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .form-row label,
+  .form-row input,
+  .form-row select,
+  .form-row textarea {
+    font-size: 0.85rem;
+  }
+  .submit-btn {
+    padding: 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  .hero__bg {
+    background: url('images/mobile_bg.png') center/cover no-repeat !important;
+    /* Ensure mobile bg is also dark */
+    filter: brightness(0.3);
+  }
+}
